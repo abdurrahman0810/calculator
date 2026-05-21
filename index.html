@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Kalkulator</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="section">
+      <div class="btn-ikon">
+        <div class="img-ikon">
+          <img src="Vector (5).png" alt="" id="icon" />
+        </div>
+      </div>
+
+      <input type="text" id="display_calculator" value="0" readonly />
+
+      <div class="paret">
+        <div class="click">
+          <div class="btn btn-fungsi" onclick="delete_all()">AC</div>
+        </div>
+        <div class="click">
+          <div class="btn btn-fungsi" onclick="remove()">&#9003;</div>
+        </div>
+        <div class="click">
+          <div class="btn btn-fungsi" onclick="persen()">%</div>
+        </div>
+        <div class="click">
+          <div class="btn btn-operator" onclick="bagi('/')">&divide;</div>
+        </div>
+
+        <div class="click">
+          <div class="btn" onclick="nomor('7')">7</div>
+        </div>
+        <div class="click">
+          <div class="btn" onclick="nomor('8')">8</div>
+        </div>
+        <div class="click">
+          <div class="btn" onclick="nomor('9')">9</div>
+        </div>
+        <div class="click">
+          <div class="btn btn-operator" onclick="kali()">×</div>
+        </div>
+
+        <div class="click">
+          <div class="btn" onclick="nomor('4')">4</div>
+        </div>
+        <div class="click">
+          <div class="btn" onclick="nomor('5')">5</div>
+        </div>
+        <div class="click">
+          <div class="btn" onclick="nomor('6')">6</div>
+        </div>
+        <div class="click">
+          <div class="btn btn-operator" onclick="kurang()">−</div>
+        </div>
+
+        <div class="click">
+          <div class="btn" onclick="nomor('1')">1</div>
+        </div>
+        <div class="click">
+          <div class="btn" onclick="nomor('2')">2</div>
+        </div>
+        <div class="click">
+          <div class="btn" onclick="nomor('3')">3</div>
+        </div>
+        <div class="click">
+          <div class="btn btn-operator" onclick="tambah()">+</div>
+        </div>
+
+        <div class="click" style="grid-column: span 2">
+          <div class="btn btn-nol" onclick="nomor('0')">0</div>
+        </div>
+        <div class="click">
+          <div class="btn" onclick="titik()">.</div>
+        </div>
+        <div class="click">
+          <div class="btn btn-sama" onclick="equals()">=</div>
+        </div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>

@@ -1,0 +1,134 @@
+@font-face {
+  font-family: DS;
+  src: url(DS-DIGIT.TTF);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #d0d0dc;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  font-family: "inter";
+}
+
+.section {
+  background-color: #e4e4ee;
+  border-radius: 20px;
+  padding: 10px 22px 24px;
+  width: 340px;
+}
+#icon {
+  /* background-image: none; */
+  /* background-color: #ffffff; */
+}
+.btn-ikon {
+  display: flex;
+  /* justify-content: center; */
+  align-items: center;
+  /* height: 40px; */
+  padding-left: 6px;
+  width: 2.7vw;
+  background-color: #ffffff;
+  margin-bottom: 90px;
+ border-radius: 5px;
+background: linear-gradient(145deg, #e6e6e6, #ffffff);
+box-shadow:  8px 8px 16px #d9d9d9,
+             -8px -8px 16px #ffffff;
+}
+.img-ikon img {
+  width: 100%;
+}
+#display_calculator {
+  width: 100%;
+  border: 3px solid rgba(176, 189, 163, 1);
+  border-radius: 16px;
+  padding: 14px 18px;
+  font-family: DS;
+  font-size: 40px;
+  font-weight: bold;
+  color: black;
+  text-align: right;
+  margin-bottom: 22px;
+  height: 14vh;
+  background-color: #b9c4b0;
+  cursor: pointer;
+}
+
+.paret {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+}
+
+.click {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.btn {
+  width: 64px;
+  height: 64px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 20px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.9s;
+
+  background-color: #e4e4ee;
+  border-radius: 50%;
+  box-shadow:
+    4px 4px 10px rgba(0, 0, 0, 0.15),
+    -3px -3px 8px rgba(255, 255, 255, 0.9);
+
+  color: #333;
+}
+
+.btn:active {
+  box-shadow:
+    2px 2px 5px rgba(0, 0, 0, 0.2) inset,
+    -1px -1px 4px rgba(255, 255, 255, 0.6) inset;
+  transition: 0.7s;
+}
+.btn:hover {
+  transition: 0.7s;
+  border-radius: 50%;
+  background: #ffffff;
+  box-shadow:
+    inset 20px 20px 60px #bebebe,
+    inset -20px -20px 60px #ffffff;
+}
+
+.btn-fungsi {
+  color: #f5861f;
+}
+
+.btn-operator {
+  color: #f5861f;
+  font-size: 24px;
+}
+
+.btn-nol {
+  width: 140px;
+  border-radius: 25px;
+  justify-content: flex-start;
+  padding-left: 26px;
+}
+
+.btn-sama {
+  background-color: #f5861f;
+  color: white;
+  font-size: 26px;
+  box-shadow:
+    4px 4px 12px rgba(245, 134, 31, 0.5),
+    -2px -2px 6px rgba(255, 200, 100, 0.3);
+}

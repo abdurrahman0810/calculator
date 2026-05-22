@@ -24,15 +24,10 @@ body {
   padding: 10px 22px 24px;
   width: 340px;
 }
-#icon {
-  /* background-image: none; */
-  /* background-color: #ffffff; */
-}
+
 .btn-ikon {
   display: flex;
-  /* justify-content: center; */
   align-items: center;
-  /* height: 40px; */
   padding-left: 6px;
   width: 2.7vw;
   background-color: #ffffff;
